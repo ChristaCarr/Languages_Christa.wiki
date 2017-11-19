@@ -5,7 +5,7 @@ For my final project I'm hoping to create an 8 bit shooter similar to galaga or 
 What does it look like? (sketch would be most helpful here):
 See my previous sketch, SS_OOP.
 
-[My Repository]
+[My Repository] https://github.com/ChristaCarr/Languages_Christa
 
 Processing or P5?
 I will probably be using processing!
@@ -19,4 +19,4 @@ I am hoping to create more advanced functions, and implement a score that is gen
 Create a calendar of tasks, to include with your proposal:
 Outline the steps for completing the project, with a proposed week by week timeline. Include any research, tutorials to complete, sketch iterations, and testing.
 
-[To Do List]
+[To Do List] https://docs.google.com/spreadsheets/d/12a8WhG-cNoJP_DKn982hEKNQKTO9IH7ca3DL46d3558/edit?usp=sharing
