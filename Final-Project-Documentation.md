@@ -1,0 +1,11 @@
+A description of the project:
+NaNa Space Patrol is a simple 8- bit shooter in the same vein as Galaga or Space Invaders. I wanted to use the premise of my senior project, which takes place in space, to create a short game.
+
+How to use it (directions, controls):
+Use the mouse to move NaNa's ship up or down. Click TAB to fire. Defeat all enemies before they can come in contact with you in order to win.
+
+A link to the code:
+
+Image documentation: screen shots, GIFs, and/or video (depending on the type of project).
+
+Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
