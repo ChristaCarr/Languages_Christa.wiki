@@ -6,7 +6,7 @@ Use the mouse to move NaNa's ship up or down. Click TAB to fire. Defeat all enem
 
 **A link to the code:**  Week 3
 
-**Image documentation:**  screen shots, GIFs, and/or video (depending on the type of project).
+**Image documentation:** 
 ![](https://github.com/ChristaCarr/Languages_Christa/blob/master/Final%20Project/Week3/Week3/data/Title.png)
 ![](https://github.com/ChristaCarr/Languages_Christa/blob/master/Final%20Project/Week3/Week3/data/VisualNovel%20bg2.png)
 
