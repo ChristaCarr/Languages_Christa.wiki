@@ -1,4 +1,4 @@
-**A description of the project: **
+**A description of the project:** 
 NaNa Space Patrol is a simple 8- bit shooter in the same vein as Galaga or Space Invaders. I wanted to use the premise of my senior project, which takes place in space, to create a short game.
 
 **How to use it (directions, controls):**
