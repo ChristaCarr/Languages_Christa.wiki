@@ -4,7 +4,7 @@ NaNa Space Patrol is a simple 8- bit shooter in the same vein as Galaga or Space
 **How to use it (directions, controls):**
 Use the mouse to move NaNa's ship up or down. Click TAB to fire. Defeat all enemies before they can come in contact with you in order to win.
 
-**A link to the code:**  [Code on GoogleDrive](https://drive.google.com/open?id=1lNS0PdIxAEyUYIeDeXf-KLEe9xwel2bO)
+**A link to the code:**  [Code on GoogleDrive](https://drive.google.com/open?id=1lNS0PdIxAEyUYIeDeXf-KLEe9xwel2bO) (it exceeded the capacity for GitHub)
 
 **Image documentation:** (more screenshots on google drive!)
 ![](https://github.com/ChristaCarr/Languages_Christa/blob/master/Final%20Project/Week3/Week3/data/Title.png)
